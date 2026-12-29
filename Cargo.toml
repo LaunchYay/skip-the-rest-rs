@@ -1,0 +1,19 @@
+[package]
+name = "skip-the-rest"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "What online software costs for a team of a given size, with the maker's page behind each price. A client for the free API of Skip The Rest, no key needed."
+homepage = "https://skiptherest.com"
+documentation = "https://docs.rs/skip-the-rest"
+repository = "https://github.com/LaunchYay/skip-the-rest-rs"
+readme = "README.md"
+license = "MIT"
+keywords = ["pricing", "saas", "software", "costs", "api-client"]
+categories = ["api-bindings"]
+exclude = [".github"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "3", features = ["json"] }
